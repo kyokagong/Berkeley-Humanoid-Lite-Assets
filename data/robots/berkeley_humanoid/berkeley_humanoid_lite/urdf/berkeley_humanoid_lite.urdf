@@ -177,6 +177,24 @@
       <mass value="0.291741"/>
       <inertia ixx="0.000556491" ixy="3.82363e-06" ixz="-2.67254e-06" iyy="0.000494025" iyz="-0.000102102" izz="0.000161723"/>
     </inertial>
+    <collision>
+      <origin xyz="-0.0025 -0.002 -0.1045" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.035 0.03 0.057"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.00025 0.001 -0.0665" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.034 0.01 0.019"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.0035 0.01576 -0.0285" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.059 0.07448 0.057"/>
+      </geometry>
+    </collision>
     <!-- Part arm_left_hand_link_parts -->
     <visual>
       <origin xyz="-0.00248666 0.0134979 -0.0541316" rpy="-0.261799 3.76218e-13 1.5708"/>
@@ -351,6 +369,24 @@
       <mass value="0.291741"/>
       <inertia ixx="0.000556491" ixy="3.82363e-06" ixz="-2.67254e-06" iyy="0.000494025" iyz="-0.000102102" izz="0.000161723"/>
     </inertial>
+    <collision>
+      <origin xyz="-0.0025 -0.002 -0.1045" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.035 0.03 0.057"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.00025 0.001 -0.0665" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.034 0.01 0.019"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.0035 0.01576 -0.0285" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.059 0.07448 0.057"/>
+      </geometry>
+    </collision>
     <!-- Part arm_right_hand_link_parts -->
     <visual>
       <origin xyz="-0.00248666 0.0134979 -0.0541316" rpy="0.261799 -7.29594e-14 1.5708"/>
